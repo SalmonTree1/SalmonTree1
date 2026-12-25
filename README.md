@@ -11,8 +11,6 @@
 ### ⚙️ Languages I use
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,rust,javascript,typescript,python&theme=dark)](https://skillicons.dev)
 
-<br clear="right"/>
-
 ### 🌿 What I do beyond code
 ```cpp
 void printHobbies() {
@@ -24,3 +22,4 @@ void printHobbies() {
               << "Conducting independent research \n"
               << "learning languages (🇨🇳🇬🇧🇧🇩) \n";
 }
+<br clear="right"/>
