@@ -1,6 +1,6 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Lost-in-recursion;No-return-condition-found;Tapping-the-kernel&cursor=__&color=ff6b6b&font=Fira%20Code&size=26&width=360&height=60)](https://git.io/typing-svg)
-
 <img align="right" src="https://i.pinimg.com/736x/3c/0b/53/3c0b53143d9baef19e3b513fe3f0c6e8.jpg" width="40%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Lost-in-recursion;No-return-condition-found;Tapping-the-kernel&cursor=__&color=ff6b6b&font=Fira%20Code&size=26&width=360&height=60)](https://git.io/typing-svg)
 
 > 💬 breaking things until they explain themselves.
 
@@ -22,4 +22,5 @@ void printHobbies() {
               << "Conducting independent research \n"
               << "learning languages (🇨🇳🇬🇧🇧🇩) \n";
 }
+
 <br clear="right"/>
