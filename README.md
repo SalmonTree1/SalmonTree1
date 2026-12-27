@@ -26,7 +26,6 @@ void printHobbies() {
               << "learning languages (🇨🇳🇬🇧🇧🇩) \n";
 }
 ```
-
 <br clear="right" />
 
 ### 🗺️ Rabbit Holes I am exploring
