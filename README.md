@@ -39,9 +39,3 @@ void printHobbies() {
 | **Networking**      | `Researching` | BitTorrent client from scratch                                    |
 | **Utilities / OCR** | `Backlog`     | Background screen-region OCR daemon                               |
 | **Interpreters**    | `Backlog`     | Expression-parsing calculator and interpreter for my own language |
-
-### 📊 GitHub Stats:
-
-![](https://shion.dev)<br/>
-![](https://demolab.com)<br/>
-![](https://shion.dev)
