@@ -230,7 +230,7 @@
       "widgetId": "avatar",
       "name": "Avatar Widget",
       "position": {
-        "x": 472,
+        "x": 488,
         "y": 594
       },
       "size": {
@@ -262,7 +262,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798737028574_8n06f",
-    "updatedAt": "2026-12-31T17:10:34.264Z"
+    "revision": "rev_1798737049886_be4zq",
+    "updatedAt": "2026-12-31T17:10:53.816Z"
   }
 }
