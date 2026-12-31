@@ -1,0 +1,256 @@
+{
+  "username": "SalmonTree1",
+  "widgets": [
+    {
+      "widgetId": "header",
+      "name": "Header Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 90
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1798735675452_0"
+    },
+    {
+      "widgetId": "terminal-info",
+      "name": "Terminal-info Widget",
+      "position": {
+        "x": 296,
+        "y": 106
+      },
+      "size": {
+        "width": 488,
+        "height": 264
+      },
+      "config": {
+        "headerColor": "#c5ff4a",
+        "labelColor": "#ffa657",
+        "dotColor": "#484f58",
+        "valueColor": "#f0f6fc",
+        "statsValColor": "#79c0ff",
+        "dividerColor": "#30363d",
+        "showEmail": false,
+        "animationType": "typewriter",
+        "animationPreviewKey": 6
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1798735675452_2"
+    },
+    {
+      "widgetId": "languages",
+      "name": "Languages Widget",
+      "position": {
+        "x": 0,
+        "y": 402
+      },
+      "size": {
+        "width": 536,
+        "height": 160
+      },
+      "config": {
+        "animationType": "slide-down",
+        "animationPreviewKey": 3
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_1798735675452_3"
+    },
+    {
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
+      "position": {
+        "x": 544,
+        "y": 402
+      },
+      "size": {
+        "width": 240,
+        "height": 160
+      },
+      "config": {
+        "selectedTechs": [
+          "js",
+          "ts",
+          "py",
+          "cpp",
+          "c",
+          "rust"
+        ],
+        "theme": "dark",
+        "perLine": 4,
+        "animationType": "slide-down",
+        "animationPreviewKey": 2
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1798735675452_5"
+    },
+    {
+      "instanceId": "widget_d0c3bd14-0df0-4d40-a42d-9b4cc2a4e7be",
+      "widgetId": "avatar",
+      "name": "Avatar Widget",
+      "position": {
+        "x": 16,
+        "y": 106
+      },
+      "size": {
+        "width": 264,
+        "height": 264
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "animationType": "slide-down",
+        "animationPreviewKey": 5
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_bfc3d463-5a77-407d-b85a-a47132feef9e",
+      "widgetId": "github-readme-stats",
+      "name": "Github-readme-stats Widget",
+      "position": {
+        "x": 410,
+        "y": 578
+      },
+      "size": {
+        "width": 390,
+        "height": 210
+      },
+      "config": {
+        "animationType": "fade-in",
+        "animationPreviewKey": 2
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_3f2af7b5-9eb0-435d-847b-a9b109aa6996",
+      "widgetId": "streak-stats",
+      "name": "Streak-stats Widget",
+      "position": {
+        "x": 0,
+        "y": 578
+      },
+      "size": {
+        "width": 390,
+        "height": 210
+      },
+      "config": {
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
+    },
+    {
+      "instanceId": "widget_b2735e52-eae1-4c47-b121-15150672e63e",
+      "widgetId": "bio",
+      "name": "Bio Widget",
+      "position": {
+        "x": 0,
+        "y": 1296
+      },
+      "size": {
+        "width": 800,
+        "height": 228
+      },
+      "config": {
+        "customBio": "\nI have a hard time accepting that something works without pulling it apart. That habit pulled me towards technology and how it allows me to experiment freely.\nFor a long time, I built everything solo which takes you surprisingly far, until you hit the ceiling of doing everything yourself. What drives me now goes beyond my own code: I want to bring together people who think differently, actually want to learn, and care about shipping real work together.",
+        "animationType": "none",
+        "animationPreviewKey": 7
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
+    },
+    {
+      "instanceId": "widget_c9c64250-7eeb-469d-8e59-796495d62189",
+      "widgetId": "repositories",
+      "name": "Repositories Widget",
+      "position": {
+        "x": 0,
+        "y": 940
+      },
+      "size": {
+        "width": 800,
+        "height": 340
+      },
+      "config": {
+        "repoCardHeight": 52,
+        "repoViewMode": "grid",
+        "maxRepos": 6,
+        "repoSortBy": "updated",
+        "animationType": "fade-in",
+        "animationPreviewKey": 4
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
+    },
+    {
+      "instanceId": "widget_c94f382e-bea1-4732-8e83-d67722d84b7c",
+      "widgetId": "social-media",
+      "name": "Social-media Widget",
+      "position": {
+        "x": 0,
+        "y": 804
+      },
+      "size": {
+        "width": 800,
+        "height": 120
+      },
+      "config": {
+        "selectedSocials": [
+          "github",
+          "twitter",
+          "youtube",
+          "website",
+          "reddit"
+        ],
+        "socialUrls": {
+          "github": "https://github.com/SalmonTree1",
+          "twitter": "https://x.com/masuriumm",
+          "youtube": "https://www.youtube.com/@Masurium",
+          "reddit": "https://www.reddit.com/user/masuriumm/",
+          "website": "https://salmon.protikhamidaziz.workers.dev"
+        },
+        "animationType": "slide-left",
+        "animationPreviewKey": 4
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 11
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#c5ff4a",
+    "borderColor": "#252525",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "native"
+  },
+  "templateId": "terminal",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1798736283952_sd8nh",
+    "updatedAt": "2026-12-31T16:58:08.138Z"
+  }
+}
