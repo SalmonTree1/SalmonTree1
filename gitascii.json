@@ -38,7 +38,8 @@
         "dividerColor": "#30363d",
         "showEmail": false,
         "animationType": "typewriter",
-        "animationPreviewKey": 6
+        "animationPreviewKey": 6,
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "visible": true,
@@ -53,12 +54,13 @@
         "y": 402
       },
       "size": {
-        "width": 536,
+        "width": 512,
         "height": 160
       },
       "config": {
         "animationType": "slide-down",
-        "animationPreviewKey": 3
+        "animationPreviewKey": 3,
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "visible": true,
@@ -69,7 +71,7 @@
       "widgetId": "tech-stack",
       "name": "Tech-stack Widget",
       "position": {
-        "x": 544,
+        "x": 552,
         "y": 402
       },
       "size": {
@@ -88,7 +90,8 @@
         "theme": "dark",
         "perLine": 4,
         "animationType": "slide-down",
-        "animationPreviewKey": 2
+        "animationPreviewKey": 2,
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "visible": true,
@@ -110,7 +113,9 @@
       "config": {
         "lockAspectRatio": true,
         "animationType": "slide-down",
-        "animationPreviewKey": 5
+        "animationPreviewKey": 5,
+        "sourceType": "url",
+        "imageUrl": "https://i.pinimg.com/736x/3c/0b/53/3c0b53143d9baef19e3b513fe3f0c6e8.jpg"
       },
       "locked": false,
       "visible": true,
@@ -121,8 +126,8 @@
       "widgetId": "streak-stats",
       "name": "Streak-stats Widget",
       "position": {
-        "x": 58,
-        "y": 578
+        "x": 50,
+        "y": 594
       },
       "size": {
         "width": 390,
@@ -130,7 +135,8 @@
       },
       "config": {
         "animationType": "fade-in",
-        "animationPreviewKey": 1
+        "animationPreviewKey": 1,
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "visible": true,
@@ -142,7 +148,7 @@
       "name": "Bio Widget",
       "position": {
         "x": 0,
-        "y": 1296
+        "y": 1382
       },
       "size": {
         "width": 800,
@@ -151,7 +157,8 @@
       "config": {
         "customBio": "\nI have a hard time accepting that something works without pulling it apart. That habit pulled me towards technology and how it allows me to experiment freely.\nFor a long time, I built everything solo which takes you surprisingly far, until you hit the ceiling of doing everything yourself. What drives me now goes beyond my own code: I want to bring together people who think differently, actually want to learn, and care about shipping real work together.",
         "animationType": "none",
-        "animationPreviewKey": 7
+        "animationPreviewKey": 7,
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "visible": true,
@@ -163,7 +170,7 @@
       "name": "Repositories Widget",
       "position": {
         "x": 0,
-        "y": 940
+        "y": 1018
       },
       "size": {
         "width": 800,
@@ -175,7 +182,9 @@
         "maxRepos": 6,
         "repoSortBy": "updated",
         "animationType": "fade-in",
-        "animationPreviewKey": 4
+        "animationPreviewKey": 4,
+        "borderColor": "#7a7a7a",
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "visible": true,
@@ -187,7 +196,7 @@
       "name": "Social-media Widget",
       "position": {
         "x": 0,
-        "y": 804
+        "y": 874
       },
       "size": {
         "width": 800,
@@ -209,7 +218,8 @@
           "website": "https://salmon.protikhamidaziz.workers.dev"
         },
         "animationType": "slide-left",
-        "animationPreviewKey": 4
+        "animationPreviewKey": 4,
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "visible": true,
@@ -220,17 +230,17 @@
       "widgetId": "avatar",
       "name": "Avatar Widget",
       "position": {
-        "x": 480,
-        "y": 580
+        "x": 472,
+        "y": 594
       },
       "size": {
-        "width": 208,
-        "height": 208
+        "width": 256,
+        "height": 256
       },
       "config": {
         "lockAspectRatio": true,
         "sourceType": "url",
-        "imageUrl": "https://i.pinimg.com/736x/3c/0b/53/3c0b53143d9baef19e3b513fe3f0c6e8.jpg"
+        "imageUrl": "https://i.pinimg.com/736x/4f/4a/87/4f4a875d8995a19f2b17fb5bf08cceb0.jpg"
       },
       "locked": false,
       "visible": true,
@@ -246,12 +256,13 @@
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "dark",
-    "templateStyle": "native"
+    "templateStyle": "native",
+    "transparentBackground": true
   },
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798736580288_br1mj",
-    "updatedAt": "2026-12-31T17:03:04.271Z"
+    "revision": "rev_1798737028574_8n06f",
+    "updatedAt": "2026-12-31T17:10:34.264Z"
   }
 }
