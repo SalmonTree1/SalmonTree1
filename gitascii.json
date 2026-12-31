@@ -370,7 +370,8 @@
         "sourceType": "url",
         "imageUrl": "https://i.pinimg.com/736x/ec/d7/c2/ecd7c2edfa981e52b58cfa982c61c6cf.jpg",
         "src": "https://i.pinimg.com/736x/ec/d7/c2/ecd7c2edfa981e52b58cfa982c61c6cf.jpg",
-        "url": "https://i.pinimg.com/736x/ec/d7/c2/ecd7c2edfa981e52b58cfa982c61c6cf.jpg"
+        "url": "https://i.pinimg.com/736x/ec/d7/c2/ecd7c2edfa981e52b58cfa982c61c6cf.jpg",
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "visible": true,
@@ -392,7 +393,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798738594535_7os7a",
-    "updatedAt": "2026-12-31T17:36:38.663Z"
+    "revision": "rev_1798738614216_xr868",
+    "updatedAt": "2026-12-31T17:36:57.520Z"
   }
 }
