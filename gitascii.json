@@ -12,7 +12,9 @@
         "width": 800,
         "height": 90
       },
-      "config": {},
+      "config": {
+        "backgroundColor": "#212830"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 1,
@@ -22,12 +24,12 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 296,
-        "y": 106
+        "x": 352,
+        "y": 110
       },
       "size": {
-        "width": 488,
-        "height": 264
+        "width": 416,
+        "height": 282
       },
       "config": {
         "headerColor": "#c5ff4a",
@@ -51,7 +53,7 @@
       "name": "Languages Widget",
       "position": {
         "x": 0,
-        "y": 402
+        "y": 426
       },
       "size": {
         "width": 512,
@@ -71,8 +73,8 @@
       "widgetId": "tech-stack",
       "name": "Tech-stack Widget",
       "position": {
-        "x": 552,
-        "y": 402
+        "x": 536,
+        "y": 424
       },
       "size": {
         "width": 240,
@@ -107,8 +109,8 @@
         "y": 106
       },
       "size": {
-        "width": 264,
-        "height": 264
+        "width": 304,
+        "height": 304
       },
       "config": {
         "lockAspectRatio": true,
@@ -126,12 +128,12 @@
       "widgetId": "streak-stats",
       "name": "Streak-stats Widget",
       "position": {
-        "x": 50,
-        "y": 594
+        "x": 16,
+        "y": 602
       },
       "size": {
-        "width": 390,
-        "height": 210
+        "width": 440,
+        "height": 248
       },
       "config": {
         "animationType": "fade-in",
@@ -148,10 +150,10 @@
       "name": "Bio Widget",
       "position": {
         "x": 0,
-        "y": 1382
+        "y": 1282
       },
       "size": {
-        "width": 800,
+        "width": 792,
         "height": 228
       },
       "config": {
@@ -174,17 +176,21 @@
       },
       "size": {
         "width": 800,
-        "height": 340
+        "height": 248
       },
       "config": {
         "repoCardHeight": 52,
         "repoViewMode": "grid",
-        "maxRepos": 6,
+        "maxRepos": 3,
         "repoSortBy": "updated",
         "animationType": "fade-in",
         "animationPreviewKey": 4,
         "borderColor": "#7a7a7a",
-        "backgroundColor": "github-auto"
+        "backgroundColor": "github-auto",
+        "selectedRepos": [
+          "NoteDayOf",
+          "Champ-8"
+        ]
       },
       "locked": false,
       "visible": true,
@@ -230,8 +236,8 @@
       "widgetId": "avatar",
       "name": "Avatar Widget",
       "position": {
-        "x": 488,
-        "y": 594
+        "x": 504,
+        "y": 602
       },
       "size": {
         "width": 256,
@@ -245,6 +251,87 @@
       "locked": false,
       "visible": true,
       "zIndex": 10
+    },
+    {
+      "instanceId": "widget_bc76de4e-7aa7-4d92-8545-f09e066b9cd5",
+      "widgetId": "surveillance-telemetry",
+      "name": "Surveillance-telemetry Widget",
+      "position": {
+        "x": 12,
+        "y": 1806
+      },
+      "size": {
+        "width": 768,
+        "height": 420
+      },
+      "config": {
+        "accentColor": "#c5ff4a",
+        "customTitle": "Terminal Telemetry"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 12
+    },
+    {
+      "instanceId": "widget_6854b07d-b6bb-4e21-9ddb-ff14b84a5d7b",
+      "widgetId": "winxp-error-dialog",
+      "name": "Winxp-error-dialog Widget",
+      "position": {
+        "x": 14,
+        "y": 1534
+      },
+      "size": {
+        "width": 410,
+        "height": 248
+      },
+      "config": {
+        "themePreset": "Homestead (Olive Green)",
+        "titleGradientStart": "#738849",
+        "titleGradientEnd": "#96b169"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 14
+    },
+    {
+      "instanceId": "widget_d5d55f15-e647-450c-a08b-5111af87f65a",
+      "widgetId": "winxp-bliss",
+      "name": "Winxp-bliss Widget",
+      "position": {
+        "x": 448,
+        "y": 1534
+      },
+      "size": {
+        "width": 336,
+        "height": 240
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 16
+    },
+    {
+      "instanceId": "widget_c5556dad-75c2-40e7-b48f-8ac846b4091e",
+      "widgetId": "custom-image",
+      "name": "Custom-image Widget",
+      "position": {
+        "x": 16,
+        "y": 2242
+      },
+      "size": {
+        "width": 768,
+        "height": 416
+      },
+      "config": {
+        "sourceType": "url",
+        "imageUrl": "https://i.pinimg.com/1200x/da/c6/34/dac634d62db56a8ae115d84c0753b453.jpg",
+        "src": "https://i.pinimg.com/1200x/da/c6/34/dac634d62db56a8ae115d84c0753b453.jpg",
+        "url": "https://i.pinimg.com/1200x/da/c6/34/dac634d62db56a8ae115d84c0753b453.jpg",
+        "backgroundColor": "github-auto"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 14
     }
   ],
   "globalStyles": {
@@ -262,7 +349,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798737049886_be4zq",
-    "updatedAt": "2026-12-31T17:10:53.816Z"
+    "revision": "rev_1798738204899_yqvse",
+    "updatedAt": "2026-12-31T17:30:13.236Z"
   }
 }
