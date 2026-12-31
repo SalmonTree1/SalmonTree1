@@ -359,7 +359,7 @@
       "widgetId": "custom-image",
       "name": "Custom-image Widget",
       "position": {
-        "x": 456,
+        "x": 452,
         "y": 2242
       },
       "size": {
@@ -392,7 +392,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798738478462_hrg0b",
-    "updatedAt": "2026-12-31T17:34:42.238Z"
+    "revision": "rev_1798738594535_7os7a",
+    "updatedAt": "2026-12-31T17:36:38.663Z"
   }
 }
