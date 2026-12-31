@@ -117,31 +117,11 @@
       "zIndex": 6
     },
     {
-      "instanceId": "widget_bfc3d463-5a77-407d-b85a-a47132feef9e",
-      "widgetId": "github-readme-stats",
-      "name": "Github-readme-stats Widget",
-      "position": {
-        "x": 410,
-        "y": 578
-      },
-      "size": {
-        "width": 390,
-        "height": 210
-      },
-      "config": {
-        "animationType": "fade-in",
-        "animationPreviewKey": 2
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 7
-    },
-    {
       "instanceId": "widget_3f2af7b5-9eb0-435d-847b-a9b109aa6996",
       "widgetId": "streak-stats",
       "name": "Streak-stats Widget",
       "position": {
-        "x": 0,
+        "x": 58,
         "y": 578
       },
       "size": {
@@ -234,13 +214,34 @@
       "locked": false,
       "visible": true,
       "zIndex": 11
+    },
+    {
+      "instanceId": "widget_34bced64-56f5-4ab3-838a-6422416a813d",
+      "widgetId": "avatar",
+      "name": "Avatar Widget",
+      "position": {
+        "x": 480,
+        "y": 580
+      },
+      "size": {
+        "width": 208,
+        "height": 208
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "sourceType": "url",
+        "imageUrl": "https://i.pinimg.com/736x/3c/0b/53/3c0b53143d9baef19e3b513fe3f0c6e8.jpg"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
     }
   ],
   "globalStyles": {
-    "backgroundColor": "#060606",
+    "backgroundColor": "#1f1f1f",
     "textColor": "#e5e5e5",
     "accentColor": "#c5ff4a",
-    "borderColor": "#252525",
+    "borderColor": "#7a7a7a",
     "fontFamily": "'JetBrains Mono', monospace",
     "borderRadius": 0,
     "padding": 24,
@@ -250,7 +251,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798736283952_sd8nh",
-    "updatedAt": "2026-12-31T16:58:08.138Z"
+    "revision": "rev_1798736580288_br1mj",
+    "updatedAt": "2026-12-31T17:03:04.271Z"
   }
 }
